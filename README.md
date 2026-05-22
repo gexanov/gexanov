@@ -22,11 +22,11 @@ Python and ML developer focused on computer vision, OCR, data pipelines, and pra
 | [limbtech-website](https://github.com/gexanov/limbtech-website) | Responsive product website with static assets and contact flow | HTML, CSS, JavaScript, PHP |
 | [digital-logic-logisim-coursework](https://github.com/gexanov/digital-logic-logisim-coursework) | Logisim, CdM-8, assembly, and Game of Life coursework | Logisim, Assembly |
 | [c-programming-algorithms](https://github.com/gexanov/c-programming-algorithms) | C tasks, algorithms, data structures, and a character classifier | C, Makefile |
-| [university-ml-python-coursework](https://github.com/gexanov/university-ml-python-coursework) | Python, ML, notebooks, data fusion, and practice reports | Python, Jupyter, ML |
+| [university-ml-python-coursework](https://github.com/gexanov/university-ml-python-coursework) | Python, ML, OpenCV coursework, data fusion, and practice reports | Python, Jupyter, OpenCV |
 
 ## Toolbox
 
-`Python` `C` `Logisim` `Assembly` `FastAPI` `React` `OpenCV` `Pandas` `scikit-learn` `CatBoost` `LightGBM` `XGBoost` `PySide6` `JavaScript` `HTML/CSS`
+`Python` `C` `Logisim` `Assembly` `FastAPI` `React` `OpenCV` `OCR` `Pandas` `scikit-learn` `CatBoost` `LightGBM` `XGBoost` `PySide6` `JavaScript` `HTML/CSS`
 
 ## Profile
 
