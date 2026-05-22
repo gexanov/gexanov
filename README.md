@@ -9,6 +9,7 @@ Python and ML developer focused on computer vision, OCR, data pipelines, and pra
 - ML experiments with CatBoost, LightGBM, XGBoost, and transformer models
 - FastAPI services, React interfaces, and compact production-style demos
 - Desktop tooling for scientific and geoscience workflows
+- Digital logic, C programming, and university coursework archives
 
 ## Selected Projects
 
@@ -19,10 +20,13 @@ Python and ML developer focused on computer vision, OCR, data pipelines, and pra
 | [facies-ai](https://github.com/gexanov/facies-ai) | Desktop ML workflow for lithology and facies analysis | Python, PySide6 |
 | [sentiment-review-analyzer](https://github.com/gexanov/sentiment-review-analyzer) | Russian review sentiment analysis with an API and dashboard | FastAPI, React, scikit-learn |
 | [limbtech-website](https://github.com/gexanov/limbtech-website) | Responsive product website with static assets and contact flow | HTML, CSS, JavaScript, PHP |
+| [digital-logic-logisim-coursework](https://github.com/gexanov/digital-logic-logisim-coursework) | Logisim, CdM-8, assembly, and Game of Life coursework | Logisim, Assembly |
+| [c-programming-algorithms](https://github.com/gexanov/c-programming-algorithms) | C tasks, algorithms, data structures, and a character classifier | C, Makefile |
+| [university-ml-python-coursework](https://github.com/gexanov/university-ml-python-coursework) | Python, ML, notebooks, data fusion, and practice reports | Python, Jupyter, ML |
 
 ## Toolbox
 
-`Python` `FastAPI` `React` `OpenCV` `Pandas` `scikit-learn` `CatBoost` `LightGBM` `XGBoost` `PySide6` `JavaScript` `HTML/CSS`
+`Python` `C` `Logisim` `Assembly` `FastAPI` `React` `OpenCV` `Pandas` `scikit-learn` `CatBoost` `LightGBM` `XGBoost` `PySide6` `JavaScript` `HTML/CSS`
 
 ## Profile
 
