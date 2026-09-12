@@ -2,7 +2,7 @@
 
 [Русская версия](README.md)
 
-Python and ML developer focused on computer vision, OCR, data pipelines, and practical web tools.
+Python and ML developer with 3 years of project experience, focused on computer vision, OCR, data pipelines, and practical web tools.
 
 ## Focus
 
@@ -38,6 +38,12 @@ Python and ML developer focused on computer vision, OCR, data pipelines, and pra
 - **SHIFT Intensive, 2026** - certificate of participation in the professional development project `SHIFT Intensive`, track `Machine Learning. CV`, 2026-06-29 to 2026-07-11.
 - **IT Purple Hack 2026** - participant certificate from the MIPT School of Applied Mathematics and Computer Science.
 - **[Big Challenges / Sirius x EVRAZ NTMK, 2023/2024-2024](https://bigchallenges.ru/projects2024/tech_6)** - winner diploma in the `Advanced Manufacturing Technologies` track; project role: programmer 3. Team ML/CV project: MVP for neural-network steel microstructure analysis, 3 classes, 93.6% accuracy, web interface; Sirius also published a [news article](https://sochisirius.ru/news/6881) with a participant quote.
+- **LimbTech, 2024-2025** - project work on a website for a 3D-printed traction hand prosthetics studio. Project materials list team achievements: winner of the `Ya v dele` project in Tomsk and Top 10 projects in Russia, participation in Sber Accelerator, participation in the `Student Startup` program, MSP program completion, and winner of the `Navigator of Innovator` program by the Center for Engineering and Innovation together with Skolkovo.
+
+## Education
+
+- **Novosibirsk State University** - Applied Informatics, applied AI track.
+- Coursework and practice areas: ML, OpenCV, NLP, C, Python, digital logic, Logisim, CdM-8 assembly.
 
 ## Toolbox
 
